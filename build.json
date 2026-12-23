@@ -1,9 +1,9 @@
 {
-  "commit": "115b318b868b44d3464542d973234515da57bebd",
+  "commit": "67cf9654a83c9084ca46c5aca475accf29b0a08c",
   "ref": "main",
-  "subject": "Koala lines: Fields' first lip-sync line through the eye check (he s1.2). Six other takes (Gardens en s1.next, Village en s1.1 and arrival, Fields en arrival and s1.1, Fields he arrival) fail where his eyes turn from the side to the camera on the way home: the de-blink blends the two eye shapes across that turn, whatever the span; they need new takes.",
-  "committedAt": "2026-11-08T13:13:45+02:00",
-  "builtAt": "2026-11-08T13:14:03Z",
+  "subject": "Koala lines: 72 more lip-synced clips; in every line the voice sits on his lips, and arrivals start with the line",
+  "committedAt": "2026-12-23T11:11:08+02:00",
+  "builtAt": "2026-12-23T09:12:03Z",
   "builtBy": "chess/scripts/release-build.sh (a clean detached worktree)",
   "sourceGates": "tsc ok · vitest Tests  3904 passed (3904) · frozen core intact",
   "node": "v25.5.0",
