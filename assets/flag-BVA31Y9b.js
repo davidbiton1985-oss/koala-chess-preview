@@ -1,0 +1,1 @@
+import{au as r}from"./index-BDlMc4hu.js";const t=!0;function u(i,e=t){const n=i==null||i.trim()===""?NaN:Number(i);return Number.isFinite(n)?n:e?2:0}function o(){return u(r("vis"))}function v(){return o()>=2}function l(){const i=r("vistier");return i==="high"||i==="mid"||i==="low"?i:null}export{l as a,v};

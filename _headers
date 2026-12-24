@@ -2,6 +2,15 @@
 # Hashed bundles never change under their name: cache them for a year. Everything else keeps Cloudflare's default
 # (revalidated by ETag), because clips and their index.json are re-made under the same names as lip-sync arrives.
 # The store apps stream the lands' media from this site, so media allows any origin (docs/store/NATIVE-BUILD.md).
+# Security (12-24, docs/release/SECURITY.md): the policy is filled in per build by site/headers.mjs (scripts/deploy-site.sh).
+# Referrer-Policy must send an origin: with no-referrer the counters' beacon says "Origin: null" and the server refuses it.
+/*
+  Content-Security-Policy: %CSP%
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), serial=(), bluetooth=(), hid=(), midi=(), display-capture=(), browsing-topics=()
+  Cross-Origin-Opener-Policy: same-origin-allow-popups
+  Strict-Transport-Security: max-age=31536000
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
 /adventure/*

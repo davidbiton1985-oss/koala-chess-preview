@@ -52,7 +52,7 @@
  "tableR": 0.44,
  "tableTop": [
   0.52,
-  0.44
+  0.385
  ],
  "seatView": {
   "frame": "horizon",
@@ -124,6 +124,5 @@
    0.76,
    0.68
   ],
-  "h": 0.42
- }
+  "h": 0.42, "chair": {"model": "koala-chair.glb", "tint": [0.52, 0.42, 0.3]}}
 }
