@@ -1,9 +1,9 @@
 {
-  "commit": "8522481aca81fc9c337431e9b2897adb3593c98c",
+  "commit": "6b6e31a3e599edca702e3758cebe1e79b8f9e461",
   "ref": "main",
-  "subject": "Koala lines: all 507 voiced lines have their lip-sync; a Canyon line without its smeared teeth",
-  "committedAt": "2026-12-24T08:10:00+02:00",
-  "builtAt": "2026-12-24T06:11:19Z",
+  "subject": "Koala lines: a better take of Glacier's third Hebrew cheer",
+  "committedAt": "2026-12-24T09:47:22+02:00",
+  "builtAt": "2026-12-24T07:48:28Z",
   "builtBy": "chess/scripts/release-build.sh (a clean detached worktree)",
   "sourceGates": "tsc ok · vitest Tests  3904 passed (3904) · frozen core intact",
   "node": "v25.5.0",
