@@ -1,9 +1,9 @@
 {
-  "commit": "402bd173c16cccd5f12fb646ebcee9a59e81a248",
+  "commit": "8522481aca81fc9c337431e9b2897adb3593c98c",
   "ref": "main",
-  "subject": "Koala lines: Observatory whole; the clean opening blink in the rest of the lands",
-  "committedAt": "2026-12-23T13:43:50+02:00",
-  "builtAt": "2026-12-23T11:44:48Z",
+  "subject": "Koala lines: all 507 voiced lines have their lip-sync; a Canyon line without its smeared teeth",
+  "committedAt": "2026-12-24T08:10:00+02:00",
+  "builtAt": "2026-12-24T06:11:19Z",
   "builtBy": "chess/scripts/release-build.sh (a clean detached worktree)",
   "sourceGates": "tsc ok · vitest Tests  3904 passed (3904) · frozen core intact",
   "node": "v25.5.0",
