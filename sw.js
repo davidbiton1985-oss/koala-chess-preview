@@ -1,5 +1,5 @@
 // GENERATED at build time (vite.config.ts) — do not edit by hand; edit the `serviceWorker` template there.
-const VERSION = "koala-1798126249335";
+const VERSION = "koala-1798129265477";
 const SHELL_CACHE = `koala-shell-${VERSION}`;
 // one name across deploys: a returning player keeps every media file that did not change (see vite.config.ts)
 const MEDIA_CACHE = "koala-media-stable2-koala";

@@ -1,9 +1,9 @@
 {
-  "commit": "dfed4c20048ec7835870e2b00f388c1a819a26cf",
+  "commit": "e1385f2d56708c6bd9e6adffa0e336b0d988b1c5",
   "ref": "main",
-  "subject": "Merge the koala lane: the winning camera, still eyes, the quality list",
-  "committedAt": "2026-12-24T17:29:58+02:00",
-  "builtAt": "2026-12-24T15:30:55Z",
+  "subject": "Merge the koala lane: every picture in view is there, whole scenes",
+  "committedAt": "2026-12-24T18:20:13+02:00",
+  "builtAt": "2026-12-24T16:21:12Z",
   "builtBy": "chess/scripts/release-build.sh (a clean detached worktree)",
   "sourceGates": "tsc ok · vitest Tests  3977 passed (3977) · frozen core intact",
   "node": "v25.5.0",
