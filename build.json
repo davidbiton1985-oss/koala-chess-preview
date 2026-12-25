@@ -1,11 +1,11 @@
 {
-  "commit": "e1385f2d56708c6bd9e6adffa0e336b0d988b1c5",
+  "commit": "a987479aa265cebd59d9893b05685b5fe52624bb",
   "ref": "main",
-  "subject": "Merge the koala lane: every picture in view is there, whole scenes",
-  "committedAt": "2026-12-24T18:20:13+02:00",
-  "builtAt": "2026-12-24T16:21:12Z",
+  "subject": "Play: the koala fits inside his hanging chair, deep in the cushion (he was as big as the chair, his feet over the deck); the contact shadow lies under him only, his glow calmer",
+  "committedAt": "2026-12-25T09:43:02+02:00",
+  "builtAt": "2026-12-25T07:44:00Z",
   "builtBy": "chess/scripts/release-build.sh (a clean detached worktree)",
-  "sourceGates": "tsc ok · vitest Tests  3977 passed (3977) · frozen core intact",
+  "sourceGates": "tsc ok · vitest Tests  3979 passed (3979) · frozen core intact",
   "node": "v25.5.0",
   "vite": "6.4.3"
 }

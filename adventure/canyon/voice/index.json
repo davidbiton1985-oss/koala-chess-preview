@@ -73,9 +73,9 @@
    "tp": -1.9
   },
   "r01.s1.listen": {
-   "dur": 1.51,
-   "speech_end": 1.21,
-   "lufs": -16.2,
+   "dur": 1.16,
+   "speech_end": 0.8,
+   "lufs": -16.0,
    "tp": -1.9
   },
   "r01.s1.next": {
@@ -261,10 +261,10 @@
    "tp": -1.7
   },
   "r01.s1.listen": {
-   "dur": 2.43,
-   "speech_end": 2.13,
-   "lufs": -16.1,
-   "tp": -1.8
+   "dur": 1.27,
+   "speech_end": 0.93,
+   "lufs": -16.5,
+   "tp": -1.9
   },
   "r01.s1.next": {
    "dur": 2.41,
