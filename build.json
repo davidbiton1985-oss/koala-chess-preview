@@ -1,11 +1,11 @@
 {
-  "commit": "a987479aa265cebd59d9893b05685b5fe52624bb",
+  "commit": "8981a8677f276bf240d75cd061c8766105b3039d",
   "ref": "main",
-  "subject": "Play: the koala fits inside his hanging chair, deep in the cushion (he was as big as the chair, his feet over the deck); the contact shadow lies under him only, his glow calmer",
-  "committedAt": "2026-12-25T09:43:02+02:00",
-  "builtAt": "2026-12-25T07:44:00Z",
+  "subject": "Nordic and zen redrawn: a matte table (it mirrored the window and burned white at the koala's side), the chair in the middle, no hard ring of lamp light; a test keeps every koala on the board's centre line",
+  "committedAt": "2026-12-25T12:07:18+02:00",
+  "builtAt": "2026-12-25T10:08:16Z",
   "builtBy": "chess/scripts/release-build.sh (a clean detached worktree)",
-  "sourceGates": "tsc ok · vitest Tests  3979 passed (3979) · frozen core intact",
+  "sourceGates": "tsc ok · vitest Tests  4000 passed (4000) · frozen core intact",
   "node": "v25.5.0",
   "vite": "6.4.3"
 }
