@@ -1,9 +1,9 @@
 {
-  "commit": "8981a8677f276bf240d75cd061c8766105b3039d",
+  "commit": "9be755e6e744601e059b1234574b5d4c584ed430",
   "ref": "main",
-  "subject": "Nordic and zen redrawn: a matte table (it mirrored the window and burned white at the koala's side), the chair in the middle, no hard ring of lamp light; a test keeps every koala on the board's centre line",
-  "committedAt": "2026-12-25T12:07:18+02:00",
-  "builtAt": "2026-12-25T10:08:16Z",
+  "subject": "Full screen: the panel hangs from the top corner beside the koala, as tall as what it holds, never on the board; its handle on the same side in Hebrew; the mouse wakes it there, not over the near squares",
+  "committedAt": "2026-12-25T15:45:31+02:00",
+  "builtAt": "2026-12-25T13:46:33Z",
   "builtBy": "chess/scripts/release-build.sh (a clean detached worktree)",
   "sourceGates": "tsc ok · vitest Tests  4000 passed (4000) · frozen core intact",
   "node": "v25.5.0",
